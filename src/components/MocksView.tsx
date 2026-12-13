@@ -7,6 +7,7 @@ import {
   scoreMockTest,
 } from '../lib/mockScoring';
 import type {
+  BilingualText,
   ExamDefinition,
   MarkingScheme,
   MockQuestionAttempt,
@@ -22,7 +23,7 @@ interface MocksViewProps {
   onAddMock: (mock: MockTest) => void;
   onUpdateMock: (mock: MockTest) => void;
   onOpenReview: (mockId: string) => void;
-  readinessLabel: { en: string; ta: string };
+  readinessLabel: BilingualText;
 }
 
 export const MocksView: React.FC<MocksViewProps> = ({

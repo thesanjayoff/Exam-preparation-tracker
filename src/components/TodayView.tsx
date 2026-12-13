@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import type { AppLanguage, AppTab } from '../config/app';
 import { getTranslator, pickText } from '../i18n';
-import type { PlannedBlock, StudySession } from '../types/domain';
+import type { BilingualText, PlannedBlock, StudySession } from '../types/domain';
 import { PauseIcon, PlayIcon, ShieldIcon } from './Icons';
 
 interface TodayViewProps {
@@ -13,7 +13,7 @@ interface TodayViewProps {
   syllabusCoveragePct: number;
   dueCardsCount: number;
   memoryHealthPct: number;
-  readinessLabel: { en: string; ta: string };
+  readinessLabel: BilingualText;
   weakItems: Array<{
     topicId: string;
     name: string;

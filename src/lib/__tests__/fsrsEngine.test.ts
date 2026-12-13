@@ -8,7 +8,7 @@ import {
   optimizeFsrsParameters,
   renderClozePrompt,
 } from '../fsrsEngine';
-import type { ReviewLogRecord } from '../types/domain';
+import type { ReviewLogRecord } from '../../types/domain';
 
 describe('FSRS-6 wrapper against ts-fsrs reference test vectors', () => {
   it('matches ts-fsrs output exactly across Good/Again/Hard/Easy rating sequences', () => {

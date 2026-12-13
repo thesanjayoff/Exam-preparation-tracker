@@ -160,7 +160,7 @@ export const PrivacyBackupPanel: React.FC<PrivacyBackupPanelProps> = ({
             <input
               id="vault-pin"
               type="password"
-              autocomplete="new-password"
+              autoComplete="new-password"
               className="input"
               value={pinInput}
               onChange={(e) => setPinInput(e.target.value)}
@@ -190,7 +190,7 @@ export const PrivacyBackupPanel: React.FC<PrivacyBackupPanelProps> = ({
           <input
             id="sync-pass"
             type="password"
-            autocomplete="new-password"
+            autoComplete="new-password"
             className="input"
             value={syncPass}
             onChange={(e) => setSyncPass(e.target.value)}

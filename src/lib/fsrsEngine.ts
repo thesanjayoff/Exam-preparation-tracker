@@ -12,7 +12,7 @@ import {
 import { APP_CONFIG } from '../config/app';
 import type { Flashcard, FsrsRating, ReviewLogRecord } from '../types/domain';
 
-export function getFsrsScheduler(desiredRetention = APP_CONFIG.defaultDesiredRetention, weights?: number[]) {
+export function getFsrsScheduler(desiredRetention: number = APP_CONFIG.defaultDesiredRetention, weights?: number[]) {
   const params = generatorParameters({
     request_retention: desiredRetention,
     enable_fuzz: false,
@@ -81,7 +81,7 @@ export function createNewFlashcard(params: {
 export function previewRatings(
   fc: Flashcard,
   now = new Date(),
-  desiredRetention = APP_CONFIG.defaultDesiredRetention,
+  desiredRetention: number = APP_CONFIG.defaultDesiredRetention,
   weights?: number[]
 ) {
   const scheduler = getFsrsScheduler(desiredRetention, weights);
@@ -99,7 +99,7 @@ export function applyFsrsReview(
   fc: Flashcard,
   rating: FsrsRating,
   now = new Date(),
-  desiredRetention = APP_CONFIG.defaultDesiredRetention,
+  desiredRetention: number = APP_CONFIG.defaultDesiredRetention,
   weights?: number[]
 ): { updatedCard: Flashcard; log: ReviewLogRecord } {
   const scheduler = getFsrsScheduler(desiredRetention, weights);

@@ -96,7 +96,11 @@ export function computeExamAnalytics(params: {
   });
 
   // Position accuracy decay (thirds of paper)
-  const posStats = { early: [0, 0], middle: [0, 0], late: [0, 0] };
+  const posStats: Record<'early' | 'middle' | 'late', [number, number]> = {
+    early: [0, 0],
+    middle: [0, 0],
+    late: [0, 0],
+  };
   const diffStats: Record<'easy' | 'medium' | 'hard', [number, number]> = {
     easy: [0, 0],
     medium: [0, 0],

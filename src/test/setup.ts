@@ -1,11 +1,10 @@
 import '@testing-library/jest-dom/vitest';
 import 'fake-indexeddb/auto';
-import { webcrypto } from 'node:crypto';
 
-if (!globalThis.crypto?.subtle) {
-  Object.defineProperty(globalThis, 'crypto', {
-    value: webcrypto,
-  });
+if (typeof window !== 'undefined' && !window.scrollTo) {
+  window.scrollTo = () => {};
+} else if (typeof window !== 'undefined') {
+  window.scrollTo = () => {};
 }
 
 // Polyfill HTMLDialogElement methods for jsdom

@@ -27,7 +27,7 @@ export const TamilKeyboard: React.FC<TamilKeyboardProps> = ({ onInsert, lang }) 
             value={phonetic}
             onChange={(e) => setPhonetic(e.target.value)}
             placeholder="tamizh / arivu / kalvi..."
-            autocorrect="off"
+            autoCorrect="off"
             autoCapitalize="none"
             spellCheck={false}
           />

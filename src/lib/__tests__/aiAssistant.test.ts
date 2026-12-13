@@ -7,7 +7,7 @@ import {
   redactPersonalDetails,
   retrieveRelevantNotes,
 } from '../aiAssistant';
-import type { StudyNote } from '../types/domain';
+import type { StudyNote } from '../../types/domain';
 
 describe('Optional AI guardrails, redaction, prompt-injection defense & default-off policy', () => {
   const notes: StudyNote[] = [
