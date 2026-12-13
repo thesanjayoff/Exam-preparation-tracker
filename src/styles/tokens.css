@@ -1,0 +1,24 @@
+/* Design Tokens — Preserved 1:1 from Juice editorial ledger system */
+:root {
+  --bg: #fdfbf7;
+  --bg-cream: #fbf8f4;
+  --bg-panel: #f5efe7;
+  --bg-due: #f3ece2;
+  --bg-track: #eee7de;
+
+  --ink: #2b251f;
+  --muted: #8c847b;
+  --muted-light: #a4998d;
+  --label: #6e6257;
+
+  --hairline: #eae4dc;
+  --due-border: #d8cdbd;
+
+  --accent: #ff5700;
+  --green: #3f8f5f;
+  --warn: #e0562a;
+  --amber: #c98a2e;
+
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Noto Sans Tamil', monospace;
+}

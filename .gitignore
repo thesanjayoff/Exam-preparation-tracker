@@ -1,0 +1,32 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+*.local
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# AI / Agent tooling (never push)
+.claude/
+.gemini/
+.agents/
+.codex/
+.cursor/
+.windsurf/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+# Scratch & temp evaluation downloads
+scratch/
+*.log
