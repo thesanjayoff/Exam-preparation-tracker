@@ -179,6 +179,7 @@ export interface Flashcard {
   reps: number;
   lapses: number;
   state: number; // 0=New,1=Learning,2=Review,3=Relearning
+  learning_steps?: number;
   last_review?: string;
 }
 
